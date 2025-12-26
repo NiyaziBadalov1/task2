@@ -1,0 +1,11 @@
+body{
+    text-align: center;
+    color: red;
+}
+div{
+   width: 2000px;
+    height: 1000px;
+    background-image: url("real.png");
+    background-repeat: repeat;
+    border: 3px solid red;
+}
